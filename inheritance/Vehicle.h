@@ -10,11 +10,11 @@ private:
     int yearBuilt;
 
 public:
-    Vehicle(string manufacturer, int yearBuilt); // Constructor
-    string getManufacturer(); // Getter
-    int getYearBuilt(); // Getter
-    void setManufacturer(string manufacturer); // Setter
-    void setYearBuilt(int yearBuilt); // Setter
+    Vehicle(string manufacturer, int yearBuilt);
+    string getManufacturer();
+    int getYearBuilt();
+    void setManufacturer(string manufacturer);
+    void setYearBuilt(int yearBuilt);
     void displayInfo();
 };
 

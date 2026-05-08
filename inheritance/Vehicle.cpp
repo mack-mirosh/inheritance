@@ -2,24 +2,24 @@
 #include "Vehicle.h"
 using namespace std;
 
-Vehicle::Vehicle(string manufacturer, int yearBuilt) { // Constructor
+Vehicle::Vehicle(string manufacturer, int yearBuilt) {
     this->manufacturer = manufacturer;
     this->yearBuilt = yearBuilt;
 }
 
-string Vehicle::getManufacturer() { // Getter
+string Vehicle::getManufacturer() {
     return manufacturer;
 }
 
-int Vehicle::getYearBuilt() { // Getter
+int Vehicle::getYearBuilt() {
     return yearBuilt;
 }
 
-void Vehicle::setManufacturer(string manufacturer) { // Setter
+void Vehicle::setManufacturer(string manufacturer) {
     this->manufacturer = manufacturer;
 }
 
-void Vehicle::setYearBuilt(int yearBuilt) { // Setter
+void Vehicle::setYearBuilt(int yearBuilt) {
     this->yearBuilt = yearBuilt;
 }
 
